@@ -1,0 +1,19 @@
+{
+  "name": "ui-features-time-zones",
+  "version": "1.0.0",
+  "description": "Cypress project to test UI features depending on time zones",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  },
+  "dependencies": {
+    "serve": "^14.2.5"
+  }
+}
